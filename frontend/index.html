@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WEATHER TODAY</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <h1>WEATHER TODAY</h1>
+      </section>
+
+      <section class="panel">
+        <form id="weather-form" class="search-form" novalidate>
+          <label class="input-label" for="city-input">Cities</label>
+          <div class="input-row">
+            <input
+              id="city-input"
+              name="cities"
+              type="text"
+              placeholder="Bangkok, Tokyo, London"
+              autocomplete="off"
+            />
+            <button id="submit-button" type="submit">Get Weather</button>
+          </div>
+        </form>
+
+        <p
+          id="error"
+          class="status-message error"
+          role="alert"
+          aria-live="polite"
+        ></p>
+        <p
+          id="loading"
+          class="status-message loading hidden"
+          aria-live="polite"
+        >
+          Loading weather data...
+        </p>
+
+        <section id="current-weather" aria-live="polite"></section>
+        <section id="forecast" aria-live="polite"></section>
+        <section id="comparison" aria-live="polite"></section>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
